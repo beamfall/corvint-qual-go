@@ -1,3 +1,7 @@
+> **Unaffiliated test copy.** This is a copy of [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) at commit `b92cb2afea9a7295b5f4b68fabba17cb107a5151`,
+> kept by Beamfall only to test [Corvint](https://github.com/beamfall/corvint). Beamfall is not affiliated with or
+> endorsed by the project. Please use the original repository for code, issues and contributions.
+
 <div align="center">
 <sup>Special thanks to:</sup>
 <br>
